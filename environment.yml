@@ -1,0 +1,19 @@
+name: clay-geoai
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - pytorch>=2.0
+  - torchvision
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - pyyaml
+  - rioxarray
+  - pip
+  - pip:
+    - pystac-client
+    - planetary-computer
+    - stackstac
+    - git+https://github.com/Clay-foundation/model.git

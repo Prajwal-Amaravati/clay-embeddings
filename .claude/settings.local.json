@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:clay-foundation.github.io)",
+      "WebFetch(domain:github.com)",
+      "Bash(python3 -c \"import torch; print\\(f'torch: {torch.__version__}'\\)\")",
+      "Bash(python3 -c \"import pystac_client; print\\('pystac_client: OK'\\)\")",
+      "Bash(python3 -c \"import planetary_computer; print\\('planetary_computer: OK'\\)\")",
+      "Bash(python3 -c \"import stackstac; print\\('stackstac: OK'\\)\")",
+      "Bash(python3 -c \"import sklearn; print\\(f'sklearn: {sklearn.__version__}'\\)\")",
+      "Read(//Users/prajwal/miniforge3/bin/**)",
+      "Read(//Users/prajwal/mambaforge/bin/**)",
+      "Read(//Users/prajwal/miniconda3/bin/**)",
+      "Read(//Users/prajwal/anaconda3/bin/**)"
+    ]
+  }
+}

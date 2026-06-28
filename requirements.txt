@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision
+numpy
+pystac-client
+stackstac
+rioxarray
+planetary-computer
+matplotlib
+scikit-learn
+PyYAML
+git+https://github.com/Clay-foundation/model.git
